@@ -46,21 +46,22 @@
 
       <div class="card">
         <h2>2. On-Device Local Storage</h2>
-        <p>StretchRelay stores only your functional app state locally on your device using Apple’s standard <code>UserDefaults</code> storage:</p>
+        <p>Each device stores app data in its own local files, excluded from backup.</p>
         <ul>
           <li>Transition buffer settings and voice/haptic toggles (on iPhone).</li>
           <li>Custom routine ordering, skipped poses, favorite flags, and per-pose timing overrides (on iPhone).</li>
-          <li>Your latest paused or interrupted session snapshot (routine, pose, side, and remaining seconds) on iPhone and Apple Watch independently so you can resume accurately.</li>
+          <li>Your latest session on each device, including the routine, pose, side, progress and time remaining.</li>
         </ul>
-        <p>This local data stays on your device and is never transmitted to our servers (we operate no user data servers).</p>
+        <p>We do not upload these files or share them with third parties.</p>
       </div>
 
       <div class="card">
         <h2>3. Data Retention &amp; Deletion</h2>
         <ul>
-          <li><strong>Retention:</strong> Preferences and paused snapshots remain stored locally on your device only until you clear them or delete the app.</li>
-          <li><strong>Clear inside the app:</strong> You can dismiss a paused session directly from the Home banner, reset timing rules or routine customizations in Settings / Routine Editor, or use <em>Clear All Local Data</em> in Settings to remove all saved preferences and snapshots immediately.</li>
-          <li><strong>Complete removal:</strong> Deleting StretchRelay from your iPhone or Apple Watch permanently removes all locally stored app data.</li>
+          <li>Settings remain until changed or deleted. A new session replaces the previous resume point. Completing a routine clears it.</li>
+          <li><strong>iPhone</strong> · Dismiss a resume point from Home, edit preferences in Settings or the routine editor, or choose <em>Settings → Clear All Local Data</em>.</li>
+          <li><strong>Apple Watch</strong> · From the app’s home screen choose <em>Privacy &amp; Legal → Clear All Local Data</em>.</li>
+          <li>Clearing local data or deleting the app removes local settings and progress on that device only. Your purchase is unaffected.</li>
         </ul>
       </div>
 

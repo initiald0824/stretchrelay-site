@@ -41,7 +41,7 @@
 
       <div class="card">
         <h2>How does Apple Watch pacing work with wrist-down or screen-off?</h2>
-        <p>StretchRelay Watch uses Apple’s standard Physical Therapy extended runtime session with an independent monotonic timer. Because watchOS can limit haptics when the watch screen sleeps or becomes inactive, StretchRelay includes a built-in 10-Round Haptic Lab so you can verify haptic feel on your watch—and if haptics drop in a specific mode, iPhone foreground spoken cues remain the most reliable hands-free option.</p>
+        <p>StretchRelay Watch provides standalone text, countdown, and native haptic pacing (the 20 static vector pose plates and routine editor live on iPhone) using Apple’s extended runtime session (<code>WKExtendedRuntimeSession</code>) with an independent monotonic timer. Because watchOS can limit, suppress, or expire extended runtime haptics when the watch screen sleeps or becomes inactive, StretchRelay does not guarantee uninterrupted background haptic delivery—it includes a built-in 10-Round Haptic Lab so you can test feel on your watch, and iPhone foreground spoken cues remain the most reliable hands-free option.</p>
       </div>
 
       <div class="card">

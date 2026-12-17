@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — StretchRelay</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="i18n.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">StretchRelay</a>
+      <nav>
+        <a href="index.html" data-i18n="nav_home">Overview</a>
+        <a class="active" href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+        <a href="terms.html" data-i18n="nav_terms">Terms</a>
+        <a href="support.html" data-i18n="nav_support">Support</a>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+        </select>
+      </nav>
+    </header>
+
+    <main>
+      <span class="eyebrow" data-i18n="privacy_eyebrow">Privacy Policy</span>
+      <h1 data-i18n="privacy_title">Zero accounts. Zero tracking. On-device by design.</h1>
+      <p class="lead">Effective Date: December 17, 2026 · Applies to StretchRelay for iOS and watchOS (<code>com.matrixloom.stretchrelay</code>).</p>
+
+      <div class="card">
+        <h2>1. Data We Do Not Collect</h2>
+        <ul>
+          <li>We do <strong>not</strong> require user accounts, registration, or sign-in.</li>
+          <li>We do <strong>not</strong> collect personal information, analytics, crash telemetry, advertising identifiers, or location data.</li>
+          <li>We do <strong>not</strong> track you across apps or websites owned by other companies.</li>
+          <li>StretchRelay v1 does <strong>not</strong> access, read, or write Apple Health (HealthKit) data.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. On-Device Local Storage</h2>
+        <p>StretchRelay stores only your functional app state locally on your device using Apple’s standard <code>UserDefaults</code> storage:</p>
+        <ul>
+          <li>Transition buffer settings and voice/haptic toggles.</li>
+          <li>Custom routine ordering, skipped poses, favorite flags, and per-pose timing overrides.</li>
+          <li>Your latest paused or interrupted session snapshot (routine, pose, side, and remaining seconds) so you can resume accurately.</li>
+        </ul>
+        <p>This local data stays on your device and is never transmitted to our servers (we operate no user data servers).</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Retention:</strong> Preferences and paused snapshots remain stored locally on your device only until you clear them or delete the app.</li>
+          <li><strong>Clear inside the app:</strong> You can dismiss a paused session directly from the Home banner, reset timing rules or routine customizations in Settings / Routine Editor, or use <em>Clear All Local Data</em> in Settings to remove all saved preferences and snapshots immediately.</li>
+          <li><strong>Complete removal:</strong> Deleting StretchRelay from your iPhone or Apple Watch permanently removes all locally stored app data.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. In-App Purchases &amp; System APIs</h2>
+        <p>StretchRelay Lifetime Pro is processed exclusively by Apple via StoreKit 2. We do not see or store your payment card or billing information. On-device timing uses the system monotonic uptime clock (<code>ProcessInfo.systemUptime</code>) solely to keep countdowns accurate without drift.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Contact</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at <a class="link" href="mailto:jundai0824@gmail.com">jundai0824@gmail.com</a>.</p>
+      </div>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 StretchRelay</span>
+      <span>Contact: <a class="link" href="mailto:jundai0824@gmail.com">jundai0824@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
